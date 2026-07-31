@@ -1,0 +1,8 @@
+git status
+git add .
+git commit -m "Initial commit - QuoteCraft Agency Estimation Platform"
+__pycache__/
+*.pyc
+venv/
+.env
+quotecraft.db

@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>QuoteCraft | Proposal</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+<link rel="stylesheet"
+href="{{ url_for('static', filename='css/quotation.css') }}">
+
+</head>
+
+<body>
+
+<div class="container">
+
+<header>
+
+<div>
+
+<h1>
+
+QuoteCraft
+
+</h1>
+
+<p>
+
+Professional Project Proposal
+
+</p>
+
+</div>
+
+<div class="quote-box">
+
+<div>
+
+Proposal ID
+
+</div>
+
+<strong id="quoteId"></strong>
+
+</div>
+
+</header>
+
+<section class="hero">
+
+<div class="hero-card">
+
+<h2 id="clientName">
+
+Client
+
+</h2>
+
+<p id="projectType"></p>
+
+</div>
+
+<div class="price-card">
+
+<div>
+
+Estimated Project Cost
+
+</div>
+
+<h1 id="projectCost">
+
+₹0
+
+</h1>
+
+</div>
+
+</section>
+
+<section class="summary">
+
+<div class="info-card">
+
+<h3>
+
+Timeline
+
+</h3>
+
+<p id="timeline"></p>
+
+</div>
+
+<div class="info-card">
+
+<h3>
+
+Complexity
+
+</h3>
+
+<p id="complexity"></p>
+
+</div>
+
+<div class="info-card">
+
+<h3>
+
+Priority
+
+</h3>
+
+<p id="priority"></p>
+
+</div>
+
+<div class="info-card">
+
+<h3>
+
+Pages
+
+</h3>
+
+<p id="pages"></p>
+
+</div>
+
+</section>
+
+<section class="two-column">
+
+<div class="left-column">
+
+<div class="card">
+
+<h2>
+
+Cost Breakdown
+
+</h2>
+
+<table>
+
+<thead>
+
+<tr>
+
+<th>
+
+Description
+
+</th>
+
+<th>
+
+Amount
+
+</th>
+
+</tr>
+
+</thead>
+
+<tbody id="breakdownTable">
+
+</tbody>
+
+</table>
+
+</div>
+
+<div class="card">
+
+<h2>
+
+Recommendations
+
+</h2>
+
+<div id="recommendations">
+
+</div>
+
+</div>
+
+</div>
+
+<div class="right-column">
+
+<div class="card">
+
+<h2>
+
+Technology Stack
+
+</h2>
+
+<div class="stack-row">
+
+<span>
+
+Frontend
+
+</span>
+
+<strong id="frontend"></strong>
+
+</div>
+
+<div class="stack-row">
+
+<span>
+
+Backend
+
+</span>
+
+<strong id="backend"></strong>
+
+</div>
+
+<div class="stack-row">
+
+<span>
+
+Database
+
+</span>
+
+<strong id="database"></strong>
+
+</div>
+
+<div class="stack-row">
+
+<span>
+
+Deployment
+
+</span>
+
+<strong id="deployment"></strong>
+
+</div>
+
+</div>
+
+<div class="card">
+
+<h2>
+
+Development Roadmap
+
+</h2>
+
+<div class="roadmap">
+
+<div>
+
+Week 1
+
+<span>
+
+Planning
+
+</span>
+
+</div>
+
+<div>
+
+Week 2
+
+<span>
+
+UI Development
+
+</span>
+
+</div>
+
+<div>
+
+Week 3
+
+<span>
+
+Backend
+
+</span>
+
+</div>
+
+<div>
+
+Week 4
+
+<span>
+
+Testing
+
+</span>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<footer>
+
+<button id="downloadBtn">
+
+Download Proposal
+
+</button>
+
+<a href="/">
+
+Create Another Quote
+
+</a>
+
+</footer>
+
+</div>
+
+<script src="{{ url_for('static', filename='js/quotation.js') }}"></script>
+
+</body>
+
+</html>
